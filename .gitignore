@@ -1,5 +1,6 @@
 # Custom
-pack-lock.json
+package-lock.json
+dist/
 
 # Logs
 logs
